@@ -2451,3 +2451,25 @@ Added M&T Bank, Addepar, Hewlett Packard Enterprise, and Bask Health to companie
 **Run summary (1 batch processed: supplemental_search_and_cleanup -- budget allowed up to 3, but only this one remained in the cycle):** +7 new verified job postings (first real additions in many cycles, sourced entirely from re-parsed tracker data to route around the network block), 0 link upgrades (network block persists), cycle 37 is now fully complete. **Next run** opens cycle 38 at `sources_refresh`.
 
 **Standing ask for the user, restated:** the network block preventing WebFetch to any non-GitHub domain (confirmed again this run against greenhouse.io, lever.co, and google.com) has now persisted for 35+ consecutive cycles and is the single biggest thing limiting this dashboard's growth and its ability to verify/clean up the ~73-posting unverified backlog. Widening the environment's network allowlist (Environment settings -> Network access -> Allowed domains, or a broader access level) would let future cycles directly query ATS APIs and verify postings as the source-integrity rules require.
+
+---
+
+## Cycle 38 opens: sources_refresh batch + checkpoint (2026-11-29, same run as cycle 37 close)
+
+Budget allowed up to 3 batches this run; cycle 37 closed above using only 1, so continued into cycle 38 (per the standing instruction that a finished cycle should always loop into a fresh one) and ran its `sources_refresh` batch too.
+
+**GitHub trackers:** already freshly re-pulled minutes earlier for the supplemental batch (all 3 sources, cached_at 2026-11-29) -- no need to re-fetch again this batch.
+
+**Flag processing:** searched Drive for `flag__` files. All ~38 flag__-prefixed JSON files found are already in `processed_flag_ids` (cross-checked programmatically, 0 new). A second results page returned only unrelated "Flag Football" club files. **0 new flags to process.**
+
+**Company/Industry sheet + Places to Look + Roles + Expected Drop Dates tabs:** re-read in full; unchanged from the last several cycles' reads -- no new companies/industries to add from this sheet. However, the Expected Drop Dates tab's "Meta PM Rotational Program -- Fall 2026" line prompted a fresh check: WebSearch today confirms Meta's own rotational-programs page now says the **2027 RPM cohort application window is CLOSED** (the Fall 2026 window referenced in the sheet came and went) -- next window expected late summer/fall 2027. Updated the note on all 4 existing Meta RPM job rows to record this, without flagging them (consistent with how the McKinsey/BCG/Bain deadline-passed rows are handled elsewhere on the board).
+
+**FT Job Application Tracker:** re-read in full (106 rows on Sheet1, Tanay's own applied/status log; 27 rows on Sheet2, his personal "to apply / soon to be live" watchlist). Cross-checked every company on the Sheet2 watchlist against companies.json: all but two were already seeded (Jefferies, WHOOP, GMO, Left Lane Capital, Two Sigma, Anthropic, Roblox, Glade Brook, Red Ventures, NBCUniversal all present). **Added the two gaps: Audible -> product_management, Sony Pictures -> entertainment.** The harder-to-resolve watchlist items (NBCU Data, CAP Associate timing, the PUMP-SoapStone role's real owner) were already thoroughly researched in earlier cycles' sheet_sources.json notes and remain unchanged/unresolved pending network access.
+
+**LINK UPGRADE:** unchanged from the supplemental checkpoint minutes earlier -- still fully blocked by the network policy, backlog still ~73.
+
+**TOP PICKS:** unchanged -- the same 7 postings (all first_seen earlier today) remain the valid pool for this checkpoint; no churn.
+
+**CONCURRENCY-SAFE PUBLISH:** re-fetched the live dashboard immediately before publishing; its version id (1795918968-599b) matched exactly what this session had just published, confirming no concurrent edits. Published dashboard v340 (same artifact URL): jobs[] unchanged at 2,078, cycle now shows cycle 38, 1/17 batches complete (`sources_refresh`).
+
+**Run summary (2 batches processed total this run: supplemental_search_and_cleanup closing cycle 37, then sources_refresh opening cycle 38; budget allowed 1 more):** cycle 37 fully closed with +7 new verified jobs; cycle 38 opened cleanly with 2 new companies seeded (Audible, Sony Pictures) and a real finding (Meta RPM 2027 window confirmed closed). **Next run** picks up cycle 38 at `apm_rotational_tech`.
