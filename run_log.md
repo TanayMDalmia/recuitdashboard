@@ -2513,3 +2513,23 @@ Ran 2 supplementary WebSearch queries (APM 2027 site-restricted to greenhouse/le
 **Run summary (3 batches processed, budget limit reached): consulting +1 job (unverified link, sanctioned search-URL fallback), corporate_rotational +0, quant_trading +0. 0 link upgrades (verification blocked). Cycle 38 now 7/17 batches complete.** **Next run** picks up cycle 38 at `pe_investing`.
 
 **Standing ask for the user, restated:** the network block preventing WebFetch to any non-GitHub domain has now persisted 37+ consecutive cycles. Widening the environment's network allowlist (Environment settings -> Network access -> Allowed domains) to include at least the major ATS vendor domains (greenhouse.io, lever.co, myworkdayjobs.com, icims.com, taleo.net, oraclecloud.com, ashbyhq.com, smartrecruiters.com) would unblock both new-posting verification and the ~75-posting unverified-link backlog.
+
+---
+
+## Cycle 38, run 2026-11-30 — pe_investing / venture_capital / entertainment (budget: 3 batches)
+
+**Blocker confirmed again, now total:** all four parallel research passes this run (pe_investing, venture_capital, entertainment, plus a link-upgrade retry on the 20 oldest unverified postings) independently hit the same wall — WebFetch/curl resolve to GitHub domains fine (api.github.com, raw.githubusercontent.com all 200) but every other tested host (boards-api.greenhouse.io, jobs.lever.co, jobs.a16z.com, leftlane.com, disneycareers.com, carlyle.com, even www.google.com) fails at the proxy (`getaddrinfo ENOTFOUND` / `CONNECT tunnel failed, 403`). Verified directly via `curl` in the main session too, not just by the subagents.
+
+**Decision:** one subagent reported "upgrading" 2 links (GMO, SpaceX Starlink BizOps) and marking 6 others "unavailable" (Caterpillar FLDP, Ally ALDP, WHOOP Pace Setters, Amazon Global Logistics BA, 2x Alvarez & Marsal CPI) based on WebSearch-result corroboration only, since it could not actually WebFetch anything. Per the standing "mandatory verification via actual WebFetch" rule, WebSearch corroboration alone is explicitly not sufficient to add, upgrade, or flag a posting (that's the exact practice the Aug-2026 source-integrity fix was written to stop) — so none of those 8 changes were applied. State is unchanged except cycle bookkeeping.
+
+**pe_investing:** 0 new postings (checked Blackstone, KKR, Carlyle Group via WebSearch only — all unconfirmable).
+**venture_capital:** 0 new postings (checked a16z, Sequoia, Tiger Global, Coatue, Founders Fund, Thrive Capital, Accel, Index Ventures, Lightspeed, Battery Ventures, NEA, Left Lane Capital via WebSearch only — all unconfirmable; none of these top-tier VCs currently have a confirmed-live full-time 2027 analyst/associate posting on this dashboard).
+**entertainment:** 0 new postings (checked Disney, Pixar via WebSearch only; did not reach NBCUniversal/WBD/Sony Pictures/Spotify/Live Nation/WME/CAA given the blocker made further search moot without verification).
+**LINK UPGRADE:** 0 upgrades applied (see Decision above) — backlog unchanged at 75 unverified / 0 aggregator-linked / 0 bad_link.
+**TOP PICKS:** unchanged (7 picks carried over — nothing new qualified). Appended to top_picks_history (20 kept).
+
+**CONCURRENCY-SAFE PUBLISH:** re-fetched the live dashboard before starting and again before publishing; both times it matched local state exactly (2,079 jobs, cycle 38 at 7/17), so no concurrent edits to reconcile. Published v349 with cycle bumped to 10/17 (pe_investing, venture_capital, entertainment marked complete for this cycle — the batch *process* ran to completion against its search budget, even though verification yielded zero additions) and last_refreshed set to 2026-11-30. jobs[] unchanged at 2,079 (no rows added or dropped).
+
+**Run summary: 3 batches processed (pe_investing, venture_capital, entertainment), +0 jobs, 0 link upgrades — all blocked on the persistent non-GitHub network restriction.** Cycle 38 now 10/17 batches complete. **Next run** picks up cycle 38 at `energy`.
+
+**Standing ask for the user (restated, now 38+ consecutive cycles):** widening the environment's network allowlist (Environment settings → Network access → Allowed domains) to include at least the major ATS vendor domains (greenhouse.io, lever.co, myworkdayjobs.com, icims.com, taleo.net, oraclecloud.com, ashbyhq.com, smartrecruiters.com) plus individual company career domains would unblock both new-posting verification and the ~75-posting unverified-link backlog. Not re-raising this via a push notification since it has already been surfaced every run without action — documenting here for continuity only.
