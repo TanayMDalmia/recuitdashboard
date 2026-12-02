@@ -49,7 +49,8 @@
    "supplemental_search_and_cleanup"
   ],
   "completed_this_cycle": [
-   "sources_refresh"
+   "sources_refresh",
+   "apm_rotational_tech"
   ],
   "cycle_number": 39
  },
@@ -3157,7 +3158,7 @@
    "source": "primary",
    "first_seen": "2026-07-30",
    "applied_note": "",
-   "note": " | Link check 2026-11-18: this link returns 404. That may be link rot rather than a closed program -- several of these firms still run the cohort, so search the company board directly before writing it off. | Link check 2026-11-23: WebFetch blocked this session (network policy); WebSearch corroborates the exact stored URL as Citi's own live careers listing (title/req match, posted 2026-07-15). One stale third-party mirror claims closed. Kept unverified pending direct confirmation. | Link check 2026-11-23 (2nd pass): WebSearch confirms the exact stored URL directly in results -- Citi's own live careers listing, posted 2026-07-15, req 26978721, $110k. Strong corroboration, kept unverified pending direct fetch. | Link upgrade attempt 2026-12-01: direct WebFetch/curl to the stored link's host is blocked by this session's network policy (403, no rule allows the host) -- confirmed via live test, not assumed. Could not find this exact posting on a GitHub-hosted tracker either (non-tech company or not covered by those trackers' categories). Kept unverified rather than guessing either way; needs a session with broader network access to confirm.",
+   "note": " | Link check 2026-11-18: this link returns 404. That may be link rot rather than a closed program -- several of these firms still run the cohort, so search the company board directly before writing it off. | Link check 2026-11-23: WebFetch blocked this session (network policy); WebSearch corroborates the exact stored URL as Citi's own live careers listing (title/req match, posted 2026-07-15). One stale third-party mirror claims closed. Kept unverified pending direct confirmation. | Link check 2026-11-23 (2nd pass): WebSearch confirms the exact stored URL directly in results -- Citi's own live careers listing, posted 2026-07-15, req 26978721, $110k. Strong corroboration, kept unverified pending direct fetch. | Link upgrade attempt 2026-12-01: direct WebFetch/curl to the stored link's host is blocked by this session's network policy (403, no rule allows the host) -- confirmed via live test, not assumed. Could not find this exact posting on a GitHub-hosted tracker either (non-tech company or not covered by those trackers' categories). Kept unverified rather than guessing either way; needs a session with broader network access to confirm. | Link upgrade re-check 2026-12-02: same result again -- WebFetch to jobs.citi.com still blocked (ENOTFOUND, standing network policy), same AnitaB.org mirror still claims closed but that mirror alone isn't a reliable closure signal. No change; re-check once network access broadens.",
    "link_verified": false,
    "flag_note": "Link 404s as of 2026-11-18 - verify on the company board",
    "job_id": "citibanking_capital_markets_full_time_analyst_2027new_york_ny",

@@ -2596,3 +2596,25 @@ Resumed cycle 38 at batch 14/17. Processed 3 batches: **sports**, **aviation**, 
 **CONCURRENCY-SAFE PUBLISH:** re-fetched the live board via `Artifact action:"read"` immediately before publishing — version id `1796178939-6a13`, byte-identical 2079-job state to this session's starting point (confirmed via full job_id-set diff: 0 live-only, 0 mine-only, 0 resume/cover-doc-url diffs). No concurrent edits to merge. Published job-state-JSON-only edits (cycle bump to 39 + DESRI applied_note) as dashboard version 358.
 
 **Next run** should continue cycle 39 with `apm_rotational_tech`.
+
+---
+
+## Run 2026-12-02 (cont'd) — Cycle 39: apm_rotational_tech batch + checkpoint
+
+**apm_rotational_tech:** checked all 26 seed companies. tracker_cache.json's fresh GitHub pull (4 cached rows) had no apm/PM-titled matches. Ran 2 WebSearch queries (general APM/rotational-program search; Meta RPM status check). Findings cross-checked against jobs[]:
+- Google APM University Graduate 2027 (Bengaluru) — non-US, out of scope.
+- Google APM Intern Summer 2027 — internship, not full-time; out of scope.
+- Databricks APM New Grad 2027 — already tracked (flagged unavailable this cycle's sources_refresh per SimplifyJobs closure).
+- Salesforce "Associate Product Manager (starting summer 2027)" — already tracked and unflagged (active) in jobs[]; no action needed.
+- Disney APM Program — both existing Disney APM rows already flagged unavailable; the WebSearch result's disneycareers.com URL could not be verified as a distinct new posting (WebFetch blocked) so not added as a duplicate.
+- Meta RPM — still shows "not currently accepting applications" per public sources; consistent with the existing closed-window note. No change.
+
+**Net result: 0 new jobs added.** Consistent with 38+ cycles of prior exhaustive scans of this category.
+
+**LINK UPGRADE:** attempted a re-check on the oldest real-backlog item (Citi Banking - Capital Markets FT Analyst 2027, financial_services) via WebSearch — same result as the 2026-12-01 check: WebFetch to jobs.citi.com still blocked, one stale AnitaB.org mirror claims closed but isn't a reliable signal on its own. No flag change. Backlog remains >20; LINK UPGRADE will run again next checkpoint.
+
+**TOP PICKS:** no first_seen-today jobs; existing 10 picks left unchanged.
+
+**CONCURRENCY-SAFE PUBLISH:** re-fetched live board (version 1796224873-74db) immediately before publishing — byte-identical 2079-job state to this checkpoint's starting point (0 live-only/mine-only job_id diffs; resume_sources/alumni_tracker_sheet/processed_docreq_ids all equal). Published cycle.completed_this_cycle + Citi note update as dashboard version 359.
+
+**Next run** should continue cycle 39 with `product_management`.
