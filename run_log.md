@@ -2618,3 +2618,23 @@ Resumed cycle 38 at batch 14/17. Processed 3 batches: **sports**, **aviation**, 
 **CONCURRENCY-SAFE PUBLISH:** re-fetched live board (version 1796224873-74db) immediately before publishing — byte-identical 2079-job state to this checkpoint's starting point (0 live-only/mine-only job_id diffs; resume_sources/alumni_tracker_sheet/processed_docreq_ids all equal). Published cycle.completed_this_cycle + Citi note update as dashboard version 359.
 
 **Next run** should continue cycle 39 with `product_management`.
+
+---
+
+## Run 2026-12-02 (cont'd) — Cycle 39: product_management batch + checkpoint (run close, 3/17 batches)
+
+**product_management:** checked companies.json's 46 seed companies. Ran 2 WebSearch queries targeting companies with no existing product_management-category postings (Microsoft, Intuit, PayPal, HubSpot, Snowflake, Datadog, MongoDB) plus a site-scoped ATS search. Findings:
+- Intuit PM2/RPM Program, Google APM 2027 — already tracked.
+- Salesforce APM summer 2027 — already tracked (confirmed again in apm_rotational_tech batch above).
+- Snowflake "Product Manager - Cortex Code Enablement" (Menlo Park), Airkit APM (Salesforce-affiliated, via jobs.accel.com), Solace APM College Grad 2027 (via jobs.menlovc.com), ID.me Summer 2027 APM — all surfaced only through VC-portfolio job-board mirrors or third-party aggregator snippets, none with a verbatim direct-ATS URL captured from a primary source. Per mandatory-verification-at-discovery and the never-construct-a-URL rule, none were added — skipped silently rather than guessing a URL or treating a mirror as primary.
+- Datadog/MongoDB/PayPal/HubSpot: only internship-tier results found, out of scope (full-time only).
+
+**Net result: 0 new jobs added.**
+
+**LINK UPGRADE:** re-checked Barclays "2027 Quantitative Analytics Analyst Graduate Program" (financial_services) backlog item via WebSearch — identical outcome to the 2026-12-01 check (exact stored URL corroborated as Barclays' own listing, but WebFetch still blocked). Given this and the Citi item earlier this run both returned identical results to yesterday's checks, further per-job WebSearch re-verification of this backlog is hitting diminishing returns while the network block persists — future checkpoints should prioritize the (a) jobright/aggregator-domain backlog first (currently empty) and otherwise sample new backlog items rather than re-querying the same ones daily.
+
+**TOP PICKS:** unchanged (no first_seen-today jobs this run).
+
+**CONCURRENCY-SAFE PUBLISH:** re-fetched live board (version 1796225046-7d04) immediately before publishing — byte-identical 2079-job state, 0 diffs. Published cycle.completed_this_cycle update as dashboard version 360.
+
+**Run budget (3 batches) reached — stopping here.** Next run should continue cycle 39 with `strategy_bizops`.
