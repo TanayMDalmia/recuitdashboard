@@ -2574,3 +2574,25 @@ Resumed cycle 38 at batch 14/17. Processed 3 batches: **sports**, **aviation**, 
 **CONCURRENCY-SAFE PUBLISH:** re-read the live dashboard via the Artifact tool before the first of this run's 3 publishes; it matched local state exactly (2,079 jobs, cycle 38 at 13/17), so no concurrent edits to reconcile. Published v353 (sports, cycle 14/17), v354 (aviation, cycle 15/17), v355 (alumni_outreach, cycle 16/17). jobs[] held steady at 2,079 throughout (no rows added or dropped this run).
 
 **Run summary: 3 batches processed (sports, aviation, alumni_outreach), +0 jobs, 11 link-upgrade notes added (3 skipped as protected), +1 top pick, 6 new alumni_outreach company entries + 2 refreshed — all new-posting discovery still blocked on the persistent non-GitHub network restriction.** Cycle 38 now 16/17 batches complete. **Next run** picks up cycle 38 at `supplemental_search_and_cleanup` (the last batch of this cycle — cycle 39 opens after its checkpoint).
+
+---
+
+## Run 2026-12-02 — Cycle 39 opens: sources_refresh batch + checkpoint
+
+**Cycle 38 closed today** (confirmed live dashboard showed `cycle_number: 38` with `completed_this_cycle` covering all 17 batches). Started cycle 39 fresh: `started: 2026-12-02`, `completed_this_cycle: []`, `batches_order` unchanged (no new industry added to the Sheet).
+
+**sources_refresh:**
+- `tracker_cache.json` was already refreshed today (`cached_at: 2026-12-02`) as the last step of cycle 38's `supplemental_search_and_cleanup` close, so no redundant GitHub re-pull this run.
+- Checked Google Drive for pending `flag__` files: all 39 flag files found via `search_files` (title contains 'flag__') are already present in `processed_flag_ids`. Zero new flags to process.
+- Re-read the Company/Industry sheet (1WGUBHqG0u6zLlNrAorn9v0UmEAbucnpXIcNoe_WC-T0) in full: Company/Industry, Places to look, Roles, and Expected Drop Dates tabs all unchanged from prior reads — no new companies/industries, no new industry to add to `batches_order`.
+- Re-read the FT Job Application Tracker (1T7kNdflgtNtNOCupQVhkFFRiIhuIgIUwB7IRkRyQs_I) Sheet1/Sheet2 in full. Ran a careful word-overlap fuzzy match (not loose company-substring matching, which produced ~487 false positives on a first pass — e.g. matching "Amazon BUF Return Offer" → "Offer" against every unrelated Amazon posting in jobs[]) against all jobs[] rows. Found exactly one genuine missed match: **DESRI Analyst, Investment & Acquisitions** (job_id `desrianalyst_investment_acquisitionsnew_york_ny`) now tagged `applied_note: "Tracker: Applied"`. Everything else was already correctly tagged. Sheet2 watchlist unchanged from the 2026-11-29 read.
+
+**Network blocker status:** reconfirmed still in effect — `WebFetch` to `boards.greenhouse.io` returns `ENOTFOUND`; `get_environment` shows network type "limited", `allowed_hosts: []`. This is now 39+ consecutive cycles blocked from direct ATS/company-site verification; only `github.com`/`raw.githubusercontent.com` and server-side WebSearch remain reachable. Did not attempt `update_environment` — unattended scheduled run, no one present to approve.
+
+**LINK UPGRADE (mandatory every checkpoint per crisis-fix rules):** ran the backlog assessment. (a) jobright.ai/aggregator-domain backlog: **0 remaining** — fully cleared in prior cycles. (b)+(c) postings with `link_verified` not true (excluding the ~40 rows already on the sanctioned LinkedIn-keyword-search fallback, which cannot be upgraded further without the network restriction lifting) and `flag_status: "bad_link"`: ~35 real candidates, all sitting on legitimate company/ATS domains (jobs.citi.com, search.jobs.barclays, careers.alvarezandmarsal.com, job-boards.greenhouse.io, etc.) rather than aggregators — these just haven't been WebFetch-confirmed live due to the standing network block. Attempted a direct WebFetch re-test (`boards.greenhouse.io/affirm/jobs/...`) to reconfirm the blocker is still categorical before spending more budget on this pass — confirmed ENOTFOUND, so no further upgrade attempts were made this checkpoint. Backlog remains >20, so LINK UPGRADE will run again at the next checkpoint.
+
+**TOP PICKS:** no jobs had `first_seen` 2026-12-02 added this run (sources_refresh adds no jobs). Existing 10 top_picks (unchanged from cycle 38's close) remain valid — left as-is. Not the last checkpoint of cycle 39, so `top_picks_history` was not appended (it already has a same-day entry from cycle 38's close).
+
+**CONCURRENCY-SAFE PUBLISH:** re-fetched the live board via `Artifact action:"read"` immediately before publishing — version id `1796178939-6a13`, byte-identical 2079-job state to this session's starting point (confirmed via full job_id-set diff: 0 live-only, 0 mine-only, 0 resume/cover-doc-url diffs). No concurrent edits to merge. Published job-state-JSON-only edits (cycle bump to 39 + DESRI applied_note) as dashboard version 358.
+
+**Next run** should continue cycle 39 with `apm_rotational_tech`.

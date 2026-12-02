@@ -28,7 +28,7 @@
   "1w-X9hWzwcnlclqqay-GTnwGdTQOismgI"
  ],
  "cycle": {
-  "started": "2026-11-29",
+  "started": "2026-12-02",
   "batches_order": [
    "sources_refresh",
    "apm_rotational_tech",
@@ -49,25 +49,9 @@
    "supplemental_search_and_cleanup"
   ],
   "completed_this_cycle": [
-   "sources_refresh",
-   "apm_rotational_tech",
-   "product_management",
-   "strategy_bizops",
-   "consulting",
-   "corporate_rotational",
-   "quant_trading",
-   "pe_investing",
-   "venture_capital",
-   "entertainment",
-   "energy",
-   "financial_services",
-   "space",
-   "sports",
-   "aviation",
-   "alumni_outreach",
-   "supplemental_search_and_cleanup"
+   "sources_refresh"
   ],
-  "cycle_number": 38
+  "cycle_number": 39
  },
  "processed_flag_ids": [
   "151tP8SW660PxGy2dtesQIlg1Ceoppv2G",
@@ -20357,7 +20341,7 @@
    "category": "energy",
    "source": "primary",
    "first_seen": "2026-10-10",
-   "applied_note": "",
+   "applied_note": "Tracker: Applied",
    "note": "DESRI pass 2026-10-10 (D. E. Shaw Renewable Investments runs on Rippling ATS; pulled all 76 postings, 36 US). **The one true new-grad seat at DESRI.** Verified, with no years requirement at all: \"Candidates should have an **undergraduate degree and a strong record of academic achievement**.\" Base salary **$100,000\u2013$120,000**, New York. Renewable-energy investment and acquisitions \u2014 project finance modelling, which sits directly on your energy and quantitative lanes. Note this is DESRI, the renewables affiliate, and a separate entity and hiring process from the D. E. Shaw Group rotational your tracker shows as rejected. | Closure check 2026-11-23: the page states the role is no longer available (HTTP 200). Treated as closed.",
    "link_verified": false,
    "flag_note": "Closed, re-checked 2026-11-23",
