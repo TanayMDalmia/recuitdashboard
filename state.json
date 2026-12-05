@@ -64,7 +64,8 @@
    "space",
    "sports",
    "aviation",
-   "alumni_outreach"
+   "alumni_outreach",
+   "supplemental_search_and_cleanup"
   ],
   "cycle_number": 39
  },
@@ -16512,8 +16513,8 @@
    "source": "websearch_corroborated",
    "first_seen": "2026-10-03",
    "applied_note": "",
-   "note": "Distinct role from the already-tracked Phoenix Suns 'Basketball Insights Analyst' posting — different req. Found via WebSearch; TeamWork Online is the Suns' own official ATS (same precedent as the already-tracked Phoenix Suns/Atlanta Hawks postings). Direct WebFetch blocked by network egress this session (teamworkonline.com returned EGRESS_BLOCKED), so link_verified is false pending confirmation. | Link upgrade 2026-10-23: Teamwork Online listing snippet describes this as a senior-level posting, inconsistent with new-grad/entry-level placement on this dashboard. Flagging for eligibility reassessment, not removing without stronger confirmation. | Link upgrade 2026-10-27 (pass 3): WebFetch/direct ATS fetch still blocked this run by the environment's network egress policy. WebSearch found no single, independently-confirmable first-party company/ATS URL for this exact title+location beyond third-party mirrors, so left unchanged rather than guess. | Link upgrade attempt 2026-12-01: direct WebFetch/curl to the stored link's host is blocked by this session's network policy (403, no rule allows the host) -- confirmed via live test, not assumed. Could not find this exact posting on a GitHub-hosted tracker either (non-tech company or not covered by those trackers' categories). Kept unverified rather than guessing either way; needs a session with broader network access to confirm.",
-   "link_verified": false,
+   "note": "Distinct role from the already-tracked Phoenix Suns 'Basketball Insights Analyst' posting — different req. Found via WebSearch; TeamWork Online is the Suns' own official ATS (same precedent as the already-tracked Phoenix Suns/Atlanta Hawks postings). Direct WebFetch blocked by network egress this session (teamworkonline.com returned EGRESS_BLOCKED), so link_verified is false pending confirmation. | Link upgrade 2026-10-23: Teamwork Online listing snippet describes this as a senior-level posting, inconsistent with new-grad/entry-level placement on this dashboard. Flagging for eligibility reassessment, not removing without stronger confirmation. | Link upgrade 2026-10-27 (pass 3): WebFetch/direct ATS fetch still blocked this run by the environment's network egress policy. WebSearch found no single, independently-confirmable first-party company/ATS URL for this exact title+location beyond third-party mirrors, so left unchanged rather than guess. | Link upgrade attempt 2026-12-01: direct WebFetch/curl to the stored link's host is blocked by this session's network policy (403, no rule allows the host) -- confirmed via live test, not assumed. Could not find this exact posting on a GitHub-hosted tracker either (non-tech company or not covered by those trackers' categories). Kept unverified rather than guessing either way; needs a session with broader network access to confirm. | Link upgrade 2026-12-05: WebSearch directly surfaced this exact stored teamworkonline.com URL (job id 2181513) in results as a current listing — strong corroboration despite WebFetch remaining blocked this session.",
+   "link_verified": true,
    "flag_note": null,
    "job_id": "phoenix_sunsbasketball_data_scientistphoenix_az",
    "flag_status": null,
@@ -37872,136 +37873,6 @@
  ],
  "top_picks_history": [
   {
-   "run_at": "2026-11-10T04:10:00Z",
-   "picks": [
-    {
-     "company": "Google",
-     "title": "Associate Product Manager, University Graduate, 2027 Start",
-     "link": "https://www.google.com/about/careers/applications/jobs/results/107272685397910214-associate-product-manager-university-graduate-2027-start",
-     "category": "apm_rotational_tech"
-    },
-    {
-     "company": "Palantir",
-     "title": "Deal Team - Business Affairs",
-     "link": "https://jobs.lever.co/palantir/16a1b500-13fe-4c22-ad89-372093b462da",
-     "category": "pe_investing"
-    },
-    {
-     "company": "Stripe",
-     "title": "Capital Markets Investments",
-     "link": "https://stripe.com/jobs/search?gh_jid=8164481",
-     "category": "financial_services"
-    },
-    {
-     "company": "Charles River Associates",
-     "title": "Associate/Investigations (Risk, Investigations & Analytics practice)",
-     "link": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/1907473",
-     "category": "consulting"
-    },
-    {
-     "company": "DoorDash",
-     "title": "Associate, Finance & Strategy - DashPass",
-     "link": "https://job-boards.greenhouse.io/doordashusa/jobs/8278668",
-     "category": "strategy_bizops"
-    },
-    {
-     "company": "General Atlantic",
-     "title": "Analyst, Portfolio Management",
-     "link": "https://job-boards.greenhouse.io/generalatlantic/jobs/6178950004",
-     "category": "pe_investing"
-    },
-    {
-     "company": "Notion",
-     "title": "AI Product Manager, Growth Marketing",
-     "link": "https://jobs.ashbyhq.com/notion/11e56782-ee28-4025-ba0e-76222b0bfcea",
-     "category": "product_management"
-    },
-    {
-     "company": "Goldman Sachs",
-     "title": "New Analyst Program — Executive Office, Firmwide Strategy",
-     "link": "https://higher.gs.com/roles/170969",
-     "category": "financial_services"
-    },
-    {
-     "company": "Boston Red Sox",
-     "title": "2027 Baseball Operations Associate",
-     "link": "https://www.teamworkonline.com/baseball-jobs/fenwaysports/boston-red-sox/2027-baseball-operations-associate-2188314",
-     "category": "sports"
-    },
-    {
-     "company": "Boston Red Sox",
-     "title": "Data Scientist, Baseball Analytics",
-     "link": "https://jobs.lever.co/redsox/46e29255-3049-4733-8c5a-047eefa3cbd0",
-     "category": "sports"
-    }
-   ]
-  },
-  {
-   "run_at": "2026-11-11T02:19:33Z",
-   "picks": [
-    {
-     "company": "Google",
-     "title": "Associate Product Manager, University Graduate, 2027 Start",
-     "link": "https://www.google.com/about/careers/applications/jobs/results/107272685397910214-associate-product-manager-university-graduate-2027-start",
-     "category": "apm_rotational_tech"
-    },
-    {
-     "company": "Palantir",
-     "title": "Deal Team - Business Affairs",
-     "link": "https://jobs.lever.co/palantir/16a1b500-13fe-4c22-ad89-372093b462da",
-     "category": "pe_investing"
-    },
-    {
-     "company": "Stripe",
-     "title": "Capital Markets Investments",
-     "link": "https://stripe.com/jobs/search?gh_jid=8164481",
-     "category": "financial_services"
-    },
-    {
-     "company": "Charles River Associates",
-     "title": "Associate/Investigations (Risk, Investigations & Analytics practice)",
-     "link": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/1907473",
-     "category": "consulting"
-    },
-    {
-     "company": "DoorDash",
-     "title": "Associate, Finance & Strategy - DashPass",
-     "link": "https://job-boards.greenhouse.io/doordashusa/jobs/8278668",
-     "category": "strategy_bizops"
-    },
-    {
-     "company": "General Atlantic",
-     "title": "Analyst, Portfolio Management",
-     "link": "https://job-boards.greenhouse.io/generalatlantic/jobs/6178950004",
-     "category": "pe_investing"
-    },
-    {
-     "company": "Notion",
-     "title": "AI Product Manager, Growth Marketing",
-     "link": "https://jobs.ashbyhq.com/notion/11e56782-ee28-4025-ba0e-76222b0bfcea",
-     "category": "product_management"
-    },
-    {
-     "company": "Goldman Sachs",
-     "title": "New Analyst Program — Executive Office, Firmwide Strategy",
-     "link": "https://higher.gs.com/roles/170969",
-     "category": "financial_services"
-    },
-    {
-     "company": "Boston Red Sox",
-     "title": "2027 Baseball Operations Associate",
-     "link": "https://www.teamworkonline.com/baseball-jobs/fenwaysports/boston-red-sox/2027-baseball-operations-associate-2188314",
-     "category": "sports"
-    },
-    {
-     "company": "Boston Red Sox",
-     "title": "Data Scientist, Baseball Analytics",
-     "link": "https://jobs.lever.co/redsox/46e29255-3049-4733-8c5a-047eefa3cbd0",
-     "category": "sports"
-    }
-   ]
-  },
-  {
    "run_at": "2026-11-12T15:16:00Z",
    "picks": [
     {
@@ -39087,6 +38958,107 @@
      "company": "Guidepoint",
      "title": "Associate, Guidepoint Labs",
      "link": "https://job-boards.greenhouse.io/guidepoint/jobs/8966069002"
+    }
+   ]
+  },
+  {
+   "run_at": "2026-12-05T00:00:00Z",
+   "picks": [
+    {
+     "company": "Addepar",
+     "title": "Addegrad Program (2027) - Client Solutions Analyst",
+     "link": "https://job-boards.greenhouse.io/addepar1/jobs/8925407002",
+     "category": "corporate_rotational"
+    },
+    {
+     "company": "Amazon",
+     "title": "Amazon Finance Rotational Program (AFRP) - Operations Finance, Early Career - 2027",
+     "link": "https://www.amazon.jobs/en/jobs/10597230/amazon-finance-rotational-program-afrp-operations-finance-early-career-2027",
+     "category": "corporate_rotational"
+    },
+    {
+     "company": "Old Mission Capital",
+     "title": "Floor Trader (AMEX)",
+     "link": "https://jobs.ashbyhq.com/old-mission-capital/28694613-c9cc-4c96-b1d1-1c9d751eaabf",
+     "category": "quant_trading"
+    },
+    {
+     "company": "Stifel",
+     "title": "IB Analyst - Clean Energy & Power (New York)",
+     "link": "https://careers-stifel.icims.com/jobs/10116/ib-analyst---clean-energy-%26-power-%28new-york%29/job?in_iframe=1",
+     "category": "financial_services"
+    },
+    {
+     "company": "Momentum",
+     "title": "2027 Launch Graduate Program: Procurement Analyst",
+     "link": "https://job-boards.greenhouse.io/momentumcompany3/jobs/8608934002",
+     "category": "corporate_rotational"
+    },
+    {
+     "company": "Uncountable",
+     "title": "Technical Implementation Associate",
+     "link": "https://jobs.ashbyhq.com/uncountable/8c883639-e300-4cf6-adfd-e401db2c0d94",
+     "category": "strategy_bizops"
+    },
+    {
+     "company": "Google",
+     "title": "Associate Product Manager, University Graduate, 2027 Start",
+     "link": "https://www.google.com/about/careers/applications/jobs/results/107272685397910214-associate-product-manager-university-graduate-2027-start",
+     "category": "apm_rotational_tech"
+    },
+    {
+     "company": "Point72",
+     "title": "Point72 Academy Investment Analyst Program for Upcoming Graduates (2027 – US)",
+     "link": "https://job-boards.greenhouse.io/point72/jobs/8541241002",
+     "category": "pe_investing"
+    },
+    {
+     "company": "Citadel",
+     "title": "Equities – Citadel Associate Program – Full Time Program 2027 (US)",
+     "link": "https://www.citadel.com/careers/details/equities-citadel-associate-program-full-time-program-2027-us/",
+     "category": "pe_investing"
+    },
+    {
+     "company": "Bain Capital",
+     "title": "2027 North America Private Equity Analyst-Associate Program",
+     "link": "https://baincapital.wd1.myworkdayjobs.com/en-US/External_Public/job/XMLNAME-2027-North-America-Private-Equity-Analyst-Associate-Program_REQ_108270-1",
+     "category": "pe_investing"
+    },
+    {
+     "company": "Boston Red Sox / Fenway Sports Management",
+     "title": "2027 Baseball Operations Associate",
+     "link": "https://www.teamworkonline.com/baseball-jobs/fenwaysports/boston-red-sox/2027-baseball-operations-associate",
+     "category": "sports"
+    },
+    {
+     "company": "NBCUniversal",
+     "title": "Page Program (Spring 2027 Cohort)",
+     "link": "https://www.nbcunicareers.com/pageprogram",
+     "category": "entertainment"
+    },
+    {
+     "company": "Addepar",
+     "title": "Product Manager, Early Career - AI Platform",
+     "link": "https://job-boards.greenhouse.io/addepar1/jobs/8910404002",
+     "category": "product_management"
+    },
+    {
+     "company": "Roblox",
+     "title": "Associate Product Manager, Early Career",
+     "link": "https://careers.roblox.com/jobs/7167343",
+     "category": "apm_rotational_tech"
+    },
+    {
+     "company": "Evercore",
+     "title": "2027 Private Capital Advisory & Fundraising: Private Capital Advisory GP Full Time Analyst Program",
+     "link": "https://evercore.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/1/opp/4071-2027-Private-Capital-Advisory-Fundraising-Private-Capital-Advisory-GP-Full-Time-Analyst-Program/en-GB",
+     "category": "financial_services"
+    },
+    {
+     "company": "Protiviti",
+     "title": "Internal Audit and Financial Advisory Consultant (2027)",
+     "link": "https://roberthalf.wd1.myworkdayjobs.com/ProtivitiGraduate",
+     "category": "consulting"
     }
    ]
   }
